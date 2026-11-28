@@ -1,0 +1,7 @@
+com\emergency\response\ResponseIntegrationTest.class
+com\emergency\response\allocation\IncidentResourceMapperTest.class
+com\emergency\response\SwaggerAndActuatorTest.class
+com\emergency\response\client\ResilientServiceClientTest.class
+com\emergency\response\allocation\ResourceSelectionStrategyTest.class
+com\emergency\response\service\ResponseServiceTest.class
+com\emergency\response\service\AllocationServiceTest.class
