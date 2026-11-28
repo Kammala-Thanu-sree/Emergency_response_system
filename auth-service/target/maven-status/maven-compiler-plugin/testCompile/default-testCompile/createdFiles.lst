@@ -1,0 +1,7 @@
+com\emergency\auth\service\AuthServiceExceptionTest.class
+com\emergency\auth\security\JwtUtilTest.class
+com\emergency\auth\SwaggerAndActuatorTest.class
+com\emergency\auth\AuthIntegrationTest.class
+com\emergency\auth\service\AuthServiceTest.class
+com\emergency\auth\FlywayMigrationTest.class
+com\emergency\auth\service\RefreshTokenServiceTest.class

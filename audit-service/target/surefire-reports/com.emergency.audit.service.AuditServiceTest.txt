@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.emergency.audit.service.AuditServiceTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.761 s -- in com.emergency.audit.service.AuditServiceTest

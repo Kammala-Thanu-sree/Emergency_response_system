@@ -1,0 +1,4 @@
+com\emergency\audit\repository\AuditLogRepositoryTest.class
+com\emergency\audit\SwaggerAndActuatorTest.class
+com\emergency\audit\service\AuditServiceTest.class
+com\emergency\audit\AuditIntegrationTest.class
