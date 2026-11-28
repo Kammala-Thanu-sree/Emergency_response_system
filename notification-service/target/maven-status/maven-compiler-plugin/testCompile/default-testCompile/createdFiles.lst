@@ -1,0 +1,3 @@
+com\emergency\notification\SwaggerAndActuatorTest.class
+com\emergency\notification\NotificationIntegrationTest.class
+com\emergency\notification\service\NotificationServiceTest.class
