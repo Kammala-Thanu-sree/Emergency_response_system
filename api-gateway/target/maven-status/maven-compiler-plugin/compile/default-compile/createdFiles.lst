@@ -1,0 +1,5 @@
+com\emergency\gateway\ApiGatewayApplication.class
+com\emergency\gateway\security\JwtAuthenticationFilter.class
+com\emergency\gateway\security\JwtUtil.class
+com\emergency\gateway\config\CorrelationIdFilter.class
+com\emergency\gateway\config\SecurityConfig.class

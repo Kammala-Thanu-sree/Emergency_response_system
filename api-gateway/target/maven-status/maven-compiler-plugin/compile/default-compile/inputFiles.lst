@@ -1,0 +1,5 @@
+C:\Users\vadis\OneDrive\Desktop\SOA Project\backend soa\api-gateway\src\main\java\com\emergency\gateway\ApiGatewayApplication.java
+C:\Users\vadis\OneDrive\Desktop\SOA Project\backend soa\api-gateway\src\main\java\com\emergency\gateway\config\CorrelationIdFilter.java
+C:\Users\vadis\OneDrive\Desktop\SOA Project\backend soa\api-gateway\src\main\java\com\emergency\gateway\config\SecurityConfig.java
+C:\Users\vadis\OneDrive\Desktop\SOA Project\backend soa\api-gateway\src\main\java\com\emergency\gateway\security\JwtAuthenticationFilter.java
+C:\Users\vadis\OneDrive\Desktop\SOA Project\backend soa\api-gateway\src\main\java\com\emergency\gateway\security\JwtUtil.java
